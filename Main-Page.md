@@ -1,4 +1,4 @@
-### Mana Tower, Mana Power!
+# Mana Tower, Mana Power!
 
 **欢迎来到 Mana Tower 文档 ！！**
 
